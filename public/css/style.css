@@ -1,0 +1,53 @@
+body {
+  font-family: sans-serif;
+  margin: 0;
+}
+
+header {
+  background-color: #333;
+  color: #fff;
+  padding: 1em;
+  display: flex;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.5em;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1em;
+}
+
+.hero {
+  text-align: center;
+  padding: 4em 0;
+}
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  padding: 2em 0;
+}
+
+.feature {
+  text-align: center;
+  width: 40%;
+}
+
+.leaderboard {
+    text-align: center;
+    padding: 2em 0;
+}
+
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 1em;
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
